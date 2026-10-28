@@ -28,32 +28,50 @@ Finally, while waterfall methodology generally does not allow changes to plans, 
 
 ## Definition
 
+This project is to create a system for managing hotels. Managers should be able to make a virtual representation of their hotels and manage them. 
 
+**Hotel representations should have:**
+
+* a location (where the hotel is physically located)
+
+* rooms (which can vary by different details such as price, availability, etc. and can be managed as necessary)
+
+* services (which can be provided to guests and managed)
+
+* employees (who provide the services and complete various tasks around the hotel)
+
+* guests (who make reservations of rooms in the hotel and use services)
+
+* reservations (a room or collection of rooms reserved by guests)
+
+This is not an exhaustive list of the features representations can have, and more features can be added to support these main features. 
+
+**There are three main types of people who might use this system:**
+
+* Managers: The people managing the hotel. They have the most control over the hotel representations, and can change these representations as they wish.
+
+* Employees: The people working at the hotel, added by the managers. They have limited control over the hotel representations to the extent given by their managers to assist in running the hotel. This may be making/cancelling reservations for guests or completing tasks assigned by the managers.
+
+* Guests: The people staying at the hotel. They have no control over the hotel representations. Rather, they can use the system to make reservations and request/use services provided to them.  
+
+Note: each type can be further divided into their own subtypes as needed, such as different kinds of employees or levels of management.
+
+**Each type would have their own subsystem they would be able to use, which would function almost idependently of each other.** This ensures that, for example, a guest cannot assume the role of manager. 
+
+**Each subsystem should have a website portion for the user, a control portion that responds to the user** (should not be on the user's system, for the sake of security) **and manages requests/logic, and a database portion that handles information stored/changed in the database element of the system**. 
+
+**Regarding the database element of the system, for the sake of simplicity and my own sanity, there will be one database.** Some parts of it should be accessible by multiple subsystems (such as room information, reservations, etc) while other parts of it should be restricted to specific subsystems (such as login information).
 
 ## Requirements
 
-
-
 ## Research
-
-
 
 ## Design
 
-
-
 ## Development
-
-
 
 ## Testing
 
-
-
 ## Conclusion
 
-
-
 ## Glossary
-
-
