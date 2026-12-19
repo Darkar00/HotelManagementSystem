@@ -64,6 +64,16 @@ Note: each type can be further divided into their own subtypes as needed, such a
 
 ## Requirements
 
+For requirements I will take inspiration from a previous project in two key ways. First, I wanted to divide the requirements into categories to make them easier to keep track of. Secondly, I decided to keep the requirements in a card-like structure to make them as painless to make, document, change, and keep track of.
+
+Requirements will be kept in two distinct categories, user requirements and system requirements. User requirements are made first, and are more general and "layman" requirements about the system that are easier to understand. System requirements are made by taking the user requirements and refining them into more specific requirements that can be fulfilled technically in the system. One user requirement can be refined into the multiple system requirements, since a demand could take many small parts within a system to fulfill.
+
+Additionally, I wanted to implement two more categories that the requirements of both of the previous categories would fall into, namely functional requirements and non-functional requirements (so requirements overall would be functional user requirements, functional system requirements, non-functional user requirements, and so forth). Functional requirements distinguish what requirements MUST be fulfilled for the system to function on a basic level. Non-functional requirements address other aspects of the system that are not purely functional, but are as important (such as UI, loading times, constraints on the system from external sources, etc).
+
+Regarding the requirement cards, I my plan is to make a separate section of the requirement cards in the back of this document, while I summarize said requirement cards here in this section. That way, while I work on the rest of the document and constantly have to change these cards, I will have to scroll down past sections I have not done yet, rather than scroll up past sections that I have long done with mountains of paragraphs and diagrams. I have also done this in the interest of the readers of this document as well, both to give them a reliable place to refer back to the cards to, and to give those who are not interested in the technical specs of all the requirements to get the gist and move on.
+
+For the 
+
 ## Research
 
 ## Design
@@ -73,5 +83,7 @@ Note: each type can be further divided into their own subtypes as needed, such a
 ## Testing
 
 ## Conclusion
+
+## Requirement Cards
 
 ## Glossary
